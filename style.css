@@ -1,0 +1,149 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: white;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+
+.container {
+    width: 900px;
+    margin: auto;
+}
+
+.title h1 {
+    font-size: 40px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    background: #f3d67a;
+    display: inline-block;
+    padding: 4px 8px;
+    font-size: 14px;
+    margin-bottom: 100px;
+}
+
+.globe {
+    position: relative;
+    width: 200px;
+    margin: auto;
+}
+
+.lang {
+    position: absolute;
+}
+
+.lang h3{
+    margin: 0px;
+    font-size: 16px;
+}
+
+.lang p {
+    margin: 0px;
+    font-size: 13px;
+    color: #4e524f;
+}
+
+#lang1 {
+    top: -45px;
+    left: -85px;
+}
+
+#lang2 {
+    top: 15px;
+    left: -150px;
+}
+
+#lang3 {
+    top: 70px;
+    left: -160px;
+}
+
+#lang4 {
+    top: 130px;
+    left: -160px;
+}
+
+#lang5 {
+    top: 190px;
+    left: -120px;
+}
+
+#lang6 {
+    top: -45px;
+    right: -90px;
+}
+
+#lang7 {
+    top: 15px;
+    right: -160px;
+}
+
+#lang8 {
+    top: 70px;
+    right: -180px;
+}
+
+#lang9 {
+    top: 130px;
+    right: -180px;
+}
+
+#lang10 {
+    top: 190px;
+    right: -100px;
+}
+
+.lang a {
+    text-decoration: none;
+    color: #3379D6;
+    padding: 10px 45px 20px 45px;
+}
+
+.lang a:hover {
+    text-decoration: underline;
+    background-color: #EAECF0;
+}
+
+.birthday-box {
+    background: #f6e2a8;
+    padding: 10px;
+    width: 300px;
+    margin: 80px auto 10px auto;
+    border: 1px solid black;
+    font-weight: 600;
+}
+
+.birthday-des {
+    font-size: 13px;
+    color: #9A4B4C;
+    margin-bottom: 20px;
+}
+
+.search-section input {
+    width: 350px;
+    padding: 10px;
+    border: 1px solid blue;
+    outline: none;
+}
+
+.language-btn button{
+    margin-top: 20px;
+    border: 1px solid #ccc;
+    padding: 10px;
+    width: 250px;
+    margin-left: auto;
+    margin-right: auto;
+    background: white;
+    cursor: pointer;
+}
+
+.language-btn a{
+    text-decoration: none;
+}
